@@ -1,7 +1,5 @@
 # LearnOS — Student Dashboard
 
-A Next.js 14 App Router dashboard built for the Frontend Intern Challenge.
-
 ## Stack
 
 - **Next.js 14** (App Router)
@@ -67,8 +65,3 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000 — it redirects to `/dashboard`.
-
-## Deployment
-
-Push to GitHub, import in Vercel, add the two env vars in Vercel's project settings.
